@@ -2,7 +2,7 @@
 
 An elbow exoskeleton that helps you bend your arm. Turning a potentiometer (which stands in for muscle input) drives a 20 kg-cm servo, and the servo pulls a cable to assist the elbow. An I2C LCD shows the pot reading and the servo angle, and a switch puts the system into idle mode.
 
-The build is based on the [Arduino Exoskeleton Arm](https://www.instructables.com/Arduino-Exoskeleton-Arm/) guide on Instructables and was extended as a student project in applied robotics at NMBU.
+The build is based on the [Arduino Exoskeleton Arm](https://www.instructables.com/Arduino-Exoskeleton-Arm/) guide on Instructables.
 
 ![Wiring](docs/breadboard.svg)
 
