@@ -62,6 +62,9 @@ elbow-exoskeleton/
 ├── docs/
 │   ├── wiring.md         # wiring table, power rules, troubleshooting
 │   └── breadboard.svg    # wiring diagram
+├── media/
+│   ├── exoskeleton.jpg   # photo of the finished build
+│   └── demo.mp4          # video of the exoskeleton in action
 └── README.md
 ```
 
@@ -74,4 +77,4 @@ elbow-exoskeleton/
 
 ## Author
 
-Ilwaad Mahamed, Applied Robotics, NMBU
+Ilwaad Mahamed & Sabrina Lina Kmar
